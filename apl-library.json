@@ -1,20 +1,20 @@
 {
-  "name": "sphinx_design",
-  "package": "sphinx_design",
-  "version": "1.0.0",
-  "title": "مكتبة sphinx_design — مكتبة sphinx_design للغة APL للغة APL",
-  "description": "مكتبة sphinx_design للغة APL. كلمات عربية للغة APL تلف حزمة sphinx_design.",
-  "entry": "sphinx_design_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sphinx_design"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sphinx_design"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sphinx_design"
+ "name": "sphinx_design",
+ "package": "sphinx_design",
+ "version": "1.0.0",
+ "title": "مكتبة sphinx_design للغة APL",
+ "description": "مكتبة sphinx_design للغة APL. كلمات عربية للغة APL تلف حزمة sphinx_design.",
+ "entry": "sphinx_design_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sphinx_design"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sphinx_design"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sphinx_design"
 }
