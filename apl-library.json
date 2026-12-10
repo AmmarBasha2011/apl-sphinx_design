@@ -3,7 +3,7 @@
  "package": "sphinx_design",
  "version": "1.0.0",
  "title": "مكتبة sphinx_design للغة APL",
- "description": "مكتبة sphinx_design للغة APL. كلمات عربية للغة APL تلف حزمة sphinx_design.",
+ "description": "مكوّنات ويب لصفحات Sphinx بأسماء عربية: البطاقات والأكورديون.",
  "entry": "sphinx_design_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
